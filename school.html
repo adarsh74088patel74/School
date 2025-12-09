@@ -1,0 +1,3444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RLS Inter College - Quality Education</title>
+    <meta name="description" content="Ram Lakhan Shukla Smarak Inter College - Best School in Lucknow">
+    <meta name="theme-color" content="#2c3e50">
+    <link rel="manifest" id="manifest">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #1abc9c;
+            --light-color: #f8f9fa;
+            --dark-color: #2c3e50;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --danger-color: #e74c3c;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER & NAVBAR ===== */
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #34495e 100%);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: white !important;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand img {
+            margin-right: 10px;
+            border-radius: 5px;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            padding: 8px 15px !important;
+            margin: 0 5px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white !important;
+            transform: translateY(-2px);
+        }
+
+        .navbar-toggler {
+            border: none;
+            color: white;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero-section {
+            background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-section p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .hero-btns .btn {
+            margin: 5px 10px;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #2980b9 100%);
+            border: none;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.6);
+        }
+
+        .btn-outline-light:hover {
+            background-color: white;
+            color: var(--primary-color);
+        }
+
+        /* ===== SECTIONS ===== */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            position: relative;
+            padding-bottom: 20px;
+            margin-bottom: 50px;
+            text-align: center;
+            color: var(--primary-color);
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+            border-radius: 2px;
+        }
+
+        /* ===== CARDS ===== */
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            overflow: hidden;
+            margin-bottom: 30px;
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-title {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        /* ===== FEATURES ===== */
+        .feature-box {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 10px;
+            background: white;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 2rem;
+        }
+
+        /* ===== ADMIN PANEL ===== */
+        .admin-panel {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-top: 30px;
+        }
+
+        .admin-sidebar {
+            background: linear-gradient(180deg, var(--primary-color) 0%, #1a252f 100%);
+            padding: 0;
+            min-height: 600px;
+        }
+
+        .admin-sidebar .nav-link {
+            color: rgba(255, 255, 255, 0.8) !important;
+            padding: 15px 20px;
+            border-radius: 0;
+            border-left: 4px solid transparent;
+            margin: 0;
+            transition: all 0.3s;
+        }
+
+        .admin-sidebar .nav-link:hover,
+        .admin-sidebar .nav-link.active {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left-color: var(--accent-color);
+            color: white !important;
+        }
+
+        .admin-content {
+            padding: 30px;
+        }
+
+        .admin-header {
+            background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        /* ===== TABLES ===== */
+        .data-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .data-table th {
+            background: linear-gradient(90deg, var(--primary-color), #34495e);
+            color: white;
+            font-weight: 600;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .data-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .data-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        /* ===== FORMS ===== */
+        .form-control,
+        .form-select {
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            transition: all 0.3s;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+
+        /* ===== BADGES ===== */
+        .badge {
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-weight: 500;
+        }
+
+        .badge-primary {
+            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+        }
+
+        .badge-success {
+            background: linear-gradient(135deg, var(--accent-color), #16a085);
+        }
+
+        .badge-warning {
+            background: linear-gradient(135deg, var(--warning-color), #e67e22);
+        }
+
+        .badge-danger {
+            background: linear-gradient(135deg, var(--danger-color), #c0392b);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #1a252f 100%);
+            color: white;
+            padding: 60px 0 30px;
+            margin-top: 80px;
+        }
+
+        .footer h5 {
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-social a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s;
+        }
+
+        .footer-social a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-section p {
+                font-size: 1.1rem;
+            }
+
+            .section {
+                padding: 50px 0;
+            }
+
+            .admin-sidebar {
+                min-height: auto;
+                margin-bottom: 20px;
+            }
+
+            .navbar-nav {
+                text-align: center;
+                padding: 10px 0;
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        /* ===== CUSTOM STYLES ===== */
+        .login-box {
+            max-width: 450px;
+            margin: 50px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-box h2 {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .stats-card {
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            text-align: center;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .stats-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stats-card h3 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .stats-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .result-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+        }
+
+        .result-header {
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .notification-item {
+            padding: 15px;
+            border-left: 4px solid var(--secondary-color);
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+
+        .notification-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .tab-content {
+            padding: 30px 0;
+            min-height: 500px;
+        }
+
+        /* Hide all tabs by default */
+        .tab-pane {
+            display: none;
+        }
+
+        .tab-pane.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        /* Mobile Navigation */
+        .mobile-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+            display: flex;
+            z-index: 1000;
+            padding: 10px 0;
+            display: none;
+        }
+
+        .mobile-nav-item {
+            flex: 1;
+            text-align: center;
+            color: #666;
+            text-decoration: none;
+            font-size: 0.8rem;
+            padding: 8px 5px;
+            transition: all 0.3s;
+        }
+
+        .mobile-nav-item.active {
+            color: var(--secondary-color);
+        }
+
+        .mobile-nav-item i {
+            display: block;
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-nav {
+                display: flex;
+            }
+
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        /* Install App Button */
+        .install-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+            cursor: pointer;
+            z-index: 999;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(52, 152, 219, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(52, 152, 219, 0);
+            }
+        }
+
+        /* Toast Notifications */
+        .toast {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1050;
+            max-width: 350px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .toast-header {
+            background: linear-gradient(90deg, var(--primary-color), #34495e);
+            color: white;
+            border: none;
+        }
+
+        .btn-close-white {
+            filter: invert(1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#" onclick="showTab('home')">
+                <i class="fas fa-school me-2"></i>RLS Inter College
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" onclick="showTab('home')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('about')">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('faculty')">Faculty</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('admission')">Admission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('result')">Result</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('notification')">Notification</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('events')">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('assignments')">Assignments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showTab('contact')">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-sm btn-warning text-dark" href="#" onclick="showTab('adminLogin')">
+                            <i class="fas fa-lock me-1"></i> Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav d-lg-none">
+        <a href="#" class="mobile-nav-item active" onclick="showTab('home')">
+            <i class="fas fa-home"></i> Home
+        </a>
+        <a href="#" class="mobile-nav-item" onclick="showTab('result')">
+            <i class="fas fa-chart-bar"></i> Result
+        </a>
+        <a href="#" class="mobile-nav-item" onclick="showTab('admission')">
+            <i class="fas fa-user-plus"></i> Admission
+        </a>
+        <a href="#" class="mobile-nav-item" onclick="showTab('assignments')">
+            <i class="fas fa-book"></i> Study
+        </a>
+        <a href="#" class="mobile-nav-item" onclick="showTab('adminLogin')">
+            <i class="fas fa-lock"></i> Admin
+        </a>
+    </div>
+
+    <!-- Install App Button -->
+    <div class="install-btn" id="installButton" style="display: none;">
+        <i class="fas fa-download fa-2x"></i>
+    </div>
+
+    <!-- Toast for notifications -->
+    <div class="toast" id="notificationToast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto" id="toastTitle">Notification</strong>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body" id="toastBody">
+            This is a notification message.
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container-fluid px-0" id="mainContent">
+        <!-- Home Tab -->
+        <div id="home" class="tab-pane active">
+            <div class="hero-section">
+                <div class="container">
+                    <h1>Ram Lakhan Shukla Smarak Inter College</h1>
+                    <p>Providing Quality Education Since 1995. We nurture young minds to become responsible citizens and
+                        future leaders.</p>
+                    <div class="hero-btns">
+                        <a href="#" class="btn btn-primary" onclick="showTab('admission')">
+                            <i class="fas fa-user-graduate me-2"></i>Admission Open 2024-25
+                        </a>
+                        <a href="#" class="btn btn-outline-light" onclick="showTab('result')">
+                            <i class="fas fa-chart-bar me-2"></i>Check Results
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Why Choose Our School?</h2>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chalkboard-teacher"></i>
+                                </div>
+                                <h4>Expert Faculty</h4>
+                                <p>Highly qualified and experienced teachers dedicated to student success with modern
+                                    teaching methods.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <h4>Digital Learning</h4>
+                                <p>Smart classrooms, online assignments, and digital resources for 21st century
+                                    education.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <h4>Excellent Results</h4>
+                                <p>Consistently high board results with many state rank holders over the years.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest News -->
+            <div class="section bg-light">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h2 class="section-title">Latest News & Updates</h2>
+                            <div class="notification-item">
+                                <h5>Annual Sports Day 2024</h5>
+                                <p>Annual sports day will be held on 15th December 2024. All students are requested to
+                                    participate.</p>
+                                <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 2 days ago</small>
+                            </div>
+                            <div class="notification-item">
+                                <h5>Winter Vacation Announcement</h5>
+                                <p>Winter vacation will start from 25th December 2024 to 5th January 2025.</p>
+                                <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 5 days ago</small>
+                            </div>
+                            <div class="notification-item">
+                                <h5>Parent-Teacher Meeting</h5>
+                                <p>Quarterly parent-teacher meeting scheduled for 20th November 2024.</p>
+                                <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 1 week ago</small>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary mt-3" onclick="showTab('notification')">View All
+                                Notifications</a>
+                        </div>
+                        <div class="col-lg-6">
+                            <h2 class="section-title">Upcoming Events</h2>
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title"><i class="fas fa-calendar-alt me-2 text-primary"></i>Science
+                                        Exhibition</h5>
+                                    <p class="card-text"><strong>Date:</strong> 10th November 2024</p>
+                                    <p class="card-text">Inter-school science exhibition showcasing innovative projects
+                                        by our students.</p>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title"><i class="fas fa-music me-2 text-primary"></i>Annual Cultural
+                                        Fest</h5>
+                                    <p class="card-text"><strong>Date:</strong> 20th-22nd November 2024</p>
+                                    <p class="card-text">Three-day cultural festival with music, dance, drama and art
+                                        competitions.</p>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title"><i class="fas fa-graduation-cap me-2 text-primary"></i>Career
+                                        Counseling Session</h5>
+                                    <p class="card-text"><strong>Date:</strong> 5th December 2024</p>
+                                    <p class="card-text">Guidance session for Class 12 students on career options and
+                                        higher education.</p>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary mt-3" onclick="showTab('events')">View All
+                                Events</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Tab -->
+        <div id="about" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">About Our School</h2>
+                    <div class="row mb-5">
+                        <div class="col-lg-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h4 class="card-title">Our History</h4>
+                                    <p class="card-text">Established in 1995, Ram Lakhan Shukla Smarak Inter College has
+                                        been a beacon of quality education in the region. Named after the great
+                                        educationist Shri Ram Lakhan Shukla, our institution has grown from a small
+                                        school to one of the most reputed inter colleges.</p>
+                                    <p class="card-text">Over the past three decades, we have educated thousands of
+                                        students, many of whom have achieved great success in medicine, engineering,
+                                        civil services, and entrepreneurship.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h4 class="card-title">Vision & Mission</h4>
+                                    <h5>Our Vision</h5>
+                                    <p>To develop holistic individuals who are academically excellent, socially
+                                        responsible, and globally competent.</p>
+                                    <h5 class="mt-3">Our Mission</h5>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-check-circle text-success me-2"></i>Provide a stimulating
+                                            learning environment</li>
+                                        <li><i class="fas fa-check-circle text-success me-2"></i>Foster values of
+                                            integrity and empathy</li>
+                                        <li><i class="fas fa-check-circle text-success me-2"></i>Equip students with
+                                            21st century skills</li>
+                                        <li><i class="fas fa-check-circle text-success me-2"></i>Promote innovation and
+                                            creativity</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Statistics -->
+                    <div class="row mb-5">
+                        <div class="col-md-3 col-6">
+                            <div class="stats-card"
+                                style="background: linear-gradient(135deg, var(--secondary-color), #2980b9);">
+                                <h3>25+</h3>
+                                <p>Years of Excellence</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="stats-card"
+                                style="background: linear-gradient(135deg, var(--accent-color), #16a085);">
+                                <h3>50+</h3>
+                                <p>Expert Faculty</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="stats-card"
+                                style="background: linear-gradient(135deg, var(--warning-color), #e67e22);">
+                                <h3>2000+</h3>
+                                <p>Successful Alumni</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="stats-card"
+                                style="background: linear-gradient(135deg, var(--danger-color), #c0392b);">
+                                <h3>98%</h3>
+                                <p>Pass Percentage</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Infrastructure -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Our Infrastructure</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Well-equipped Science
+                                            Laboratories</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Computer Lab with 50+
+                                            Computers</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Library with 10,000+
+                                            Books</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Smart Classrooms</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Sports Ground and
+                                            Facilities</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Auditorium with 500+
+                                            Capacity</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Medical Room with
+                                            Nurse</li>
+                                        <li class="list-group-item border-0"><i
+                                                class="fas fa-check-circle text-success me-2"></i>Cafeteria with Healthy
+                                            Food</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Faculty Tab -->
+        <div id="faculty" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Our Faculty</h2>
+                    <p class="text-center mb-5">Meet our dedicated team of experienced educators</p>
+
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <i class="fas fa-user-circle fa-5x" style="color: var(--secondary-color);"></i>
+                                    </div>
+                                    <h4 class="card-title">Dr. Amit Sharma</h4>
+                                    <h6 class="card-subtitle mb-2 text-muted">Principal</h6>
+                                    <p class="card-text">PhD in Education, 25+ years experience</p>
+                                    <p class="card-text"><strong>Subjects:</strong> Physics, Mathematics</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <i class="fas fa-user-circle fa-5x" style="color: var(--accent-color);"></i>
+                                    </div>
+                                    <h4 class="card-title">Mrs. Priya Singh</h4>
+                                    <h6 class="card-subtitle mb-2 text-muted">Vice Principal</h6>
+                                    <p class="card-text">M.Sc. in Chemistry, 20+ years experience</p>
+                                    <p class="card-text"><strong>Subjects:</strong> Chemistry</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <i class="fas fa-user-circle fa-5x" style="color: var(--primary-color);"></i>
+                                    </div>
+                                    <h4 class="card-title">Mr. Rajesh Kumar</h4>
+                                    <h6 class="card-subtitle mb-2 text-muted">Head of Science</h6>
+                                    <p class="card-text">Specialization in Biology, 18 years experience</p>
+                                    <p class="card-text"><strong>Subjects:</strong> Biology</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h4 class="card-title">Faculty Achievements</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul>
+                                        <li>5 faculty members received "Best Teacher Award"</li>
+                                        <li>Published 25+ research papers</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul>
+                                        <li>Regular participation in national workshops</li>
+                                        <li>Developed innovative teaching methodologies</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admission Tab -->
+        <div id="admission" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Admission Process</h2>
+
+                    <div class="row mb-5">
+                        <div class="col-md-8">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Admission Open for 2024-25</h4>
+                                    <p>Admissions are open for classes 6 to 12. We welcome students eager to learn in a
+                                        supportive environment.</p>
+
+                                    <h5 class="mt-4">Admission Procedure</h5>
+                                    <ol>
+                                        <li>Fill the online admission form</li>
+                                        <li>Submit required documents</li>
+                                        <li>Appear for entrance test/interview</li>
+                                        <li>Pay admission fee upon selection</li>
+                                    </ol>
+
+                                    <h5 class="mt-4">Important Dates</h5>
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered">
+                                            <thead>
+                                                <tr>
+                                                    <th>Event</th>
+                                                    <th>Date</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Admission Start Date</td>
+                                                    <td>1st March 2024</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Last Date for Submission</td>
+                                                    <td>30th April 2024</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Entrance Test</td>
+                                                    <td>5th May 2024</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Session Begins</td>
+                                                    <td>1st July 2024</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card mb-4">
+                                <div class="card-body">
+                                    <h4 class="card-title">Fee Structure</h4>
+                                    <div class="table-responsive">
+                                        <table class="table table-sm">
+                                            <thead>
+                                                <tr>
+                                                    <th>Class</th>
+                                                    <th>Annual Fee</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Class 6-8</td>
+                                                    <td>₹25,000</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Class 9-10</td>
+                                                    <td>₹30,000</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Class 11-12 (Science)</td>
+                                                    <td>₹35,000</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Class 11-12 (Commerce)</td>
+                                                    <td>₹32,000</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Contact for Admission</h4>
+                                    <p><i class="fas fa-phone me-2 text-primary"></i> 011-2555-6789</p>
+                                    <p><i class="fas fa-envelope me-2 text-primary"></i> admission@rlscollege.edu.in</p>
+                                    <p><i class="fas fa-clock me-2 text-primary"></i> 9:00 AM - 4:00 PM (Mon-Sat)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Admission Form -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Online Admission Form</h4>
+                            <form id="admissionForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="studentName" class="form-label">Student Name *</label>
+                                        <input type="text" class="form-control" id="studentName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="fatherName" class="form-label">Father's Name *</label>
+                                        <input type="text" class="form-control" id="fatherName" required>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="classApplying" class="form-label">Class Applying For *</label>
+                                        <select class="form-select" id="classApplying" required>
+                                            <option value="">Select Class</option>
+                                            <option value="6">Class 6</option>
+                                            <option value="7">Class 7</option>
+                                            <option value="8">Class 8</option>
+                                            <option value="9">Class 9</option>
+                                            <option value="10">Class 10</option>
+                                            <option value="11">Class 11</option>
+                                            <option value="12">Class 12</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="mobile" class="form-label">Mobile Number *</label>
+                                        <input type="tel" class="form-control" id="mobile" required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="address" class="form-label">Address *</label>
+                                    <textarea class="form-control" id="address" rows="3" required></textarea>
+                                </div>
+
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="terms" required>
+                                    <label class="form-check-label" for="terms">I declare that the information provided
+                                        is true and correct.</label>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Submit Admission Form</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Tab -->
+        <div id="result" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Student Results</h2>
+
+                    <div class="row mb-5">
+                        <div class="col-md-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h4 class="card-title">Check Your Result</h4>
+                                    <p class="card-text">Enter your details to view your result. You can also download
+                                        it as an image.</p>
+                                    <form id="resultForm">
+                                        <div class="mb-3">
+                                            <label for="resultClass" class="form-label">Class *</label>
+                                            <select class="form-select" id="resultClass" required>
+                                                <option value="">Select Class</option>
+                                                <option value="9">Class 9</option>
+                                                <option value="10">Class 10</option>
+                                                <option value="11">Class 11</option>
+                                                <option value="12">Class 12</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="rollNumber" class="form-label">Roll Number *</label>
+                                            <input type="text" class="form-control" id="rollNumber" required>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">View Result</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h4 class="card-title">Result Information</h4>
+                                    <h5>Class 10 Board Results 2024</h5>
+                                    <ul>
+                                        <li>Total Students: 150</li>
+                                        <li>Pass Percentage: 98.67%</li>
+                                        <li>Students with 90%+: 45</li>
+                                        <li>School Topper: Anjali Sharma (98.4%)</li>
+                                    </ul>
+
+                                    <h5 class="mt-4">Class 12 Board Results 2024</h5>
+                                    <ul>
+                                        <li>Total Students: 180</li>
+                                        <li>Pass Percentage: 96.11%</li>
+                                        <li>Science Topper: Rohan Verma (97.2%)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Result Display -->
+                    <div id="resultDisplay" style="display: none;">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h3>Your Result</h3>
+                            <div>
+                                <button class="btn btn-success me-2" onclick="downloadResult()">
+                                    <i class="fas fa-download me-1"></i> Download
+                                </button>
+                                <button class="btn btn-outline-primary" onclick="printResult()">
+                                    <i class="fas fa-print me-1"></i> Print
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="result-card" id="resultCard">
+                            <div class="result-header">
+                                <h3>Ram Lakhan Shukla Smarak Inter College</h3>
+                                <h4>Annual Examination Result 2024</h4>
+                                <p>Affiliated to Uttar Pradesh Board of Secondary Education</p>
+                            </div>
+
+                            <div class="p-4">
+                                <div class="row mb-4">
+                                    <div class="col-md-8">
+                                        <table class="table table-borderless">
+                                            <tr>
+                                                <td width="30%"><strong>Student Name:</strong></td>
+                                                <td id="resultStudentName">Anjali Sharma</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Father's Name:</strong></td>
+                                                <td id="resultFatherName">Rajesh Sharma</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Class:</strong></td>
+                                                <td id="resultStudentClass">10</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Roll No.:</strong></td>
+                                                <td id="resultStudentRoll">10125</td>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <div class="student-photo-placeholder bg-light border rounded d-flex align-items-center justify-content-center mx-auto"
+                                            style="width: 120px; height: 150px;">
+                                            <i class="fas fa-user fa-3x text-muted"></i>
+                                        </div>
+                                        <p class="mt-2 mb-0">Student Photo</p>
+                                    </div>
+                                </div>
+
+                                <div class="table-responsive">
+                                    <table class="table table-bordered text-center" id="resultTable">
+                                        <thead class="table-dark">
+                                            <tr>
+                                                <th>Subject</th>
+                                                <th>Max Marks</th>
+                                                <th>Marks</th>
+                                                <th>Grade</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="resultTableBody">
+                                            <!-- Result populated by JavaScript -->
+                                        </tbody>
+                                        <tfoot class="table-secondary">
+                                            <tr>
+                                                <td><strong>Total</strong></td>
+                                                <td><strong>500</strong></td>
+                                                <td><strong id="totalMarks">475</strong></td>
+                                                <td><strong id="totalGrade">A+</strong></td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="4" class="text-start">
+                                                    <strong>Percentage:</strong> <span id="resultPercentage">95%</span>
+                                                    |
+                                                    <strong>Result:</strong> <span class="text-success fw-bold"
+                                                        id="resultStatus">PASS</span> |
+                                                    <strong>Division:</strong> <span id="resultDivision">First</span>
+                                                </td>
+                                            </tr>
+                                        </tfoot>
+                                    </table>
+                                </div>
+
+                                <div class="row mt-4">
+                                    <div class="col-md-6">
+                                        <p><strong>Date of Issue:</strong> 25th May 2024</p>
+                                        <p><strong>Principal's Signature:</strong></p>
+                                        <div class="border-bottom w-50"></div>
+                                    </div>
+                                    <div class="col-md-6 text-end">
+                                        <p><strong>School Seal:</strong></p>
+                                        <div class="border rounded d-inline-block p-3">
+                                            <p class="mb-0 text-center">RLS Inter College</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notification Tab -->
+        <div id="notification" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Notifications & Announcements</h2>
+
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Latest Notifications</h4>
+
+                                    <div class="notification-item">
+                                        <div class="d-flex justify-content-between">
+                                            <h5>Winter Vacation Schedule</h5>
+                                            <span class="badge badge-primary">New</span>
+                                        </div>
+                                        <p>Winter vacation will be observed from 25th December 2024 to 5th January 2025.
+                                        </p>
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 5th December
+                                            2024</small>
+                                    </div>
+
+                                    <div class="notification-item">
+                                        <div class="d-flex justify-content-between">
+                                            <h5>Annual Sports Day</h5>
+                                            <span class="badge badge-primary">New</span>
+                                        </div>
+                                        <p>Annual Sports Day will be celebrated on 15th December 2024.</p>
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 2nd December
+                                            2024</small>
+                                    </div>
+
+                                    <div class="notification-item">
+                                        <h5>Parent-Teacher Meeting</h5>
+                                        <p>The quarterly Parent-Teacher Meeting is scheduled for 20th November 2024.</p>
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>Posted: 10th November
+                                            2024</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Important Dates</h4>
+                                    <ul class="list-group list-group-flush">
+                                        <li
+                                            class="list-group-item d-flex justify-content-between align-items-center border-0">
+                                            <span>Winter Vacation</span>
+                                            <span class="badge bg-primary">25 Dec - 5 Jan</span>
+                                        </li>
+                                        <li
+                                            class="list-group-item d-flex justify-content-between align-items-center border-0">
+                                            <span>Annual Sports Day</span>
+                                            <span class="badge bg-primary">15 Dec</span>
+                                        </li>
+                                        <li
+                                            class="list-group-item d-flex justify-content-between align-items-center border-0">
+                                            <span>Half-Yearly Exams</span>
+                                            <span class="badge bg-primary">10-20 Jan</span>
+                                        </li>
+                                        <li
+                                            class="list-group-item d-flex justify-content-between align-items-center border-0">
+                                            <span>Republic Day</span>
+                                            <span class="badge bg-primary">26 Jan</span>
+                                        </li>
+                                        <li
+                                            class="list-group-item d-flex justify-content-between align-items-center border-0">
+                                            <span>Annual Day Function</span>
+                                            <span class="badge bg-primary">15 Feb</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title">Quick Links</h4>
+                                    <div class="d-grid gap-2">
+                                        <a href="#" class="btn btn-outline-primary" onclick="showTab('admission')">
+                                            <i class="fas fa-user-graduate me-2"></i> Admission Form
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary" onclick="showTab('result')">
+                                            <i class="fas fa-chart-bar me-2"></i> Check Result
+                                        </a>
+                                        <a href="#" class="btn btn-outline-primary" onclick="showTab('assignments')">
+                                            <i class="fas fa-book me-2"></i> Study Material
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Events Tab -->
+        <div id="events" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">School Events & Activities</h2>
+
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <span class="badge bg-primary mb-2">15 Dec 2024</span>
+                                            <h5 class="card-title">Annual Sports Day</h5>
+                                            <p class="card-text">A day full of sports activities, races, and
+                                                competitions.</p>
+                                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i> School
+                                                Ground</p>
+                                            <p class="card-text"><i class="fas fa-clock me-2"></i> 9:00 AM - 4:00 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <span class="badge bg-primary mb-2">10 Nov 2024</span>
+                                            <h5 class="card-title">Science Exhibition</h5>
+                                            <p class="card-text">Inter-school science exhibition showcasing innovative
+                                                projects.</p>
+                                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i> School
+                                                Auditorium</p>
+                                            <p class="card-text"><i class="fas fa-clock me-2"></i> 10:00 AM - 3:00 PM
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title">Recent Events</h4>
+                                    <div class="table-responsive">
+                                        <table class="table table-hover">
+                                            <thead>
+                                                <tr>
+                                                    <th>Event</th>
+                                                    <th>Date</th>
+                                                    <th>Description</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Teachers' Day Celebration</td>
+                                                    <td>5 Sep 2024</td>
+                                                    <td>Programs to honor teachers</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Independence Day</td>
+                                                    <td>15 Aug 2024</td>
+                                                    <td>Flag hoisting ceremony</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Environment Day</td>
+                                                    <td>5 Jun 2024</td>
+                                                    <td>Tree plantation drive</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Event Calendar</h4>
+                                    <div id="eventCalendar" class="text-center">
+                                        <!-- Calendar will be generated by JavaScript -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title">Event Registration</h4>
+                                    <p>Register for upcoming events and competitions</p>
+                                    <div class="d-grid gap-2">
+                                        <button class="btn btn-outline-primary" onclick="registerEvent('Sports Day')">
+                                            <i class="fas fa-running me-2"></i> Sports Day
+                                        </button>
+                                        <button class="btn btn-outline-primary"
+                                            onclick="registerEvent('Cultural Fest')">
+                                            <i class="fas fa-music me-2"></i> Cultural Fest
+                                        </button>
+                                        <button class="btn btn-outline-primary"
+                                            onclick="registerEvent('Science Exhibition')">
+                                            <i class="fas fa-flask me-2"></i> Science Exhibition
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Assignments Tab -->
+        <div id="assignments" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Study Resources</h2>
+
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Select Class</h5>
+                                    <div class="list-group">
+                                        <a href="#" class="list-group-item list-group-item-action active"
+                                            onclick="filterResources('all')">All Classes</a>
+                                        <a href="#" class="list-group-item list-group-item-action"
+                                            onclick="filterResources('9')">Class 9</a>
+                                        <a href="#" class="list-group-item list-group-item-action"
+                                            onclick="filterResources('10')">Class 10</a>
+                                        <a href="#" class="list-group-item list-group-item-action"
+                                            onclick="filterResources('11')">Class 11</a>
+                                        <a href="#" class="list-group-item list-group-item-action"
+                                            onclick="filterResources('12')">Class 12</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-9">
+                            <div class="row" id="resourcesContainer">
+                                <!-- Resources will be loaded by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Tab -->
+        <div id="contact" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Contact Us</h2>
+
+                    <div class="row mb-5">
+                        <div class="col-md-8">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title">Get in Touch</h4>
+                                    <form id="contactForm">
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="contactName" class="form-label">Your Name *</label>
+                                                <input type="text" class="form-control" id="contactName" required>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label for="contactEmail" class="form-label">Email *</label>
+                                                <input type="email" class="form-control" id="contactEmail" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="contactSubject" class="form-label">Subject *</label>
+                                            <input type="text" class="form-control" id="contactSubject" required>
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="contactMessage" class="form-label">Message *</label>
+                                            <textarea class="form-control" id="contactMessage" rows="5"
+                                                required></textarea>
+                                        </div>
+
+                                        <button type="submit" class="btn btn-primary">Send Message</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h4 class="card-title">Contact Information</h4>
+                                    <div class="mb-4">
+                                        <h5><i class="fas fa-map-marker-alt me-2 text-primary"></i> Address</h5>
+                                        <p>RLS Inter College<br>
+                                            Civil Lines, Near Gandhi Park<br>
+                                            Lucknow, Uttar Pradesh - 226001</p>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <h5><i class="fas fa-phone me-2 text-primary"></i> Phone</h5>
+                                        <p>Principal Office: 011-2555-6789<br>
+                                            Admission: 011-2555-6791</p>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <h5><i class="fas fa-envelope me-2 text-primary"></i> Email</h5>
+                                        <p>Principal: principal@rlscollege.edu.in<br>
+                                            Admission: admission@rlscollege.edu.in</p>
+                                    </div>
+
+                                    <div>
+                                        <h5><i class="fas fa-clock me-2 text-primary"></i> Office Hours</h5>
+                                        <p>Monday to Friday: 9:00 AM - 4:00 PM<br>
+                                            Saturday: 9:00 AM - 1:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Login -->
+        <div id="adminLogin" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="login-box">
+                                <h2><i class="fas fa-lock me-2"></i>Admin Login</h2>
+                                <form id="loginForm">
+                                    <div class="mb-3">
+                                        <label for="adminUsername" class="form-label">Username</label>
+                                        <input type="text" class="form-control" id="adminUsername" value="admin"
+                                            required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="adminPassword" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="adminPassword" value="admin123"
+                                            required>
+                                    </div>
+                                    <div class="d-grid">
+                                        <button type="submit" class="btn btn-primary">Login</button>
+                                    </div>
+                                    <div class="mt-3 text-center">
+                                        <small class="text-muted">Default: admin / admin123</small>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Panel -->
+        <div id="adminPanel" class="tab-pane">
+            <div class="section">
+                <div class="container">
+                    <div class="admin-panel">
+                        <div class="admin-header">
+                            <h3><i class="fas fa-tachometer-alt me-2"></i>Admin Dashboard</h3>
+                            <p class="mb-0">Welcome, <span id="adminName">Administrator</span></p>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="admin-sidebar">
+                                    <div class="nav flex-column" id="adminTabs">
+                                        <a class="nav-link active" href="#" onclick="showAdminTab('adminDashboard')">
+                                            <i class="fas fa-tachometer-alt me-2"></i>Dashboard
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminAdmission')">
+                                            <i class="fas fa-user-plus me-2"></i>Admission Requests
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminResult')">
+                                            <i class="fas fa-chart-bar me-2"></i>Manage Results
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminStudents')">
+                                            <i class="fas fa-users me-2"></i>Student Management
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminResources')">
+                                            <i class="fas fa-book me-2"></i>Study Resources
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminNotifications')">
+                                            <i class="fas fa-bell me-2"></i>Notifications
+                                        </a>
+                                        <a class="nav-link" href="#" onclick="showAdminTab('adminContact')">
+                                            <i class="fas fa-envelope me-2"></i>Contact Messages
+                                        </a>
+                                        <a class="nav-link text-warning" href="#" onclick="logoutAdmin()">
+                                            <i class="fas fa-sign-out-alt me-2"></i>Logout
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-9">
+                                <div class="admin-content">
+                                    <!-- Admin Dashboard -->
+                                    <div id="adminDashboard" class="admin-tab active">
+                                        <h4>Dashboard Overview</h4>
+                                        <div class="row mb-4">
+                                            <div class="col-md-3 col-6">
+                                                <div class="stats-card"
+                                                    style="background: linear-gradient(135deg, #3498db, #2980b9);">
+                                                    <h3 id="admissionCount">0</h3>
+                                                    <p>Admission Requests</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3 col-6">
+                                                <div class="stats-card"
+                                                    style="background: linear-gradient(135deg, #2ecc71, #27ae60);">
+                                                    <h3 id="studentCount">0</h3>
+                                                    <p>Total Students</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3 col-6">
+                                                <div class="stats-card"
+                                                    style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">
+                                                    <h3 id="resultCount">0</h3>
+                                                    <p>Results Entered</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3 col-6">
+                                                <div class="stats-card"
+                                                    style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+                                                    <h3 id="contactCount">0</h3>
+                                                    <p>Contact Messages</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="card">
+                                            <div class="card-body">
+                                                <h5 class="card-title">Quick Actions</h5>
+                                                <div class="row">
+                                                    <div class="col-md-4 mb-3">
+                                                        <button class="btn btn-outline-primary w-100"
+                                                            onclick="showAdminTab('adminAdmission')">
+                                                            <i class="fas fa-user-plus me-2"></i> Process Admissions
+                                                        </button>
+                                                    </div>
+                                                    <div class="col-md-4 mb-3">
+                                                        <button class="btn btn-outline-primary w-100"
+                                                            onclick="showAdminTab('adminResult')">
+                                                            <i class="fas fa-chart-bar me-2"></i> Add Results
+                                                        </button>
+                                                    </div>
+                                                    <div class="col-md-4 mb-3">
+                                                        <button class="btn btn-outline-primary w-100"
+                                                            onclick="showAdminTab('adminStudents')">
+                                                            <i class="fas fa-users me-2"></i> Manage Students
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Admission Requests -->
+                                    <div id="adminAdmission" class="admin-tab" style="display: none;">
+                                        <h4>Admission Requests</h4>
+                                        <div class="table-responsive">
+                                            <table class="table data-table">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Student Name</th>
+                                                        <th>Father's Name</th>
+                                                        <th>Class</th>
+                                                        <th>Mobile</th>
+                                                        <th>Date</th>
+                                                        <th>Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="admissionTable">
+                                                    <!-- Admission requests will be populated by JavaScript -->
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+                                    <!-- Manage Results -->
+                                    <div id="adminResult" class="admin-tab" style="display: none;">
+                                        <h4>Manage Results</h4>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Add Result</h5>
+                                                        <form id="addResultForm">
+                                                            <div class="mb-3">
+                                                                <label for="resultStudentSelect"
+                                                                    class="form-label">Select Student</label>
+                                                                <select class="form-select" id="resultStudentSelect">
+                                                                    <option value="">Select Student</option>
+                                                                    <!-- Students will be populated by JavaScript -->
+                                                                </select>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="examType" class="form-label">Exam
+                                                                    Type</label>
+                                                                <select class="form-select" id="examType">
+                                                                    <option value="Annual">Annual Exam</option>
+                                                                    <option value="Half-Yearly">Half-Yearly</option>
+                                                                    <option value="Unit Test">Unit Test</option>
+                                                                </select>
+                                                            </div>
+
+                                                            <h6 class="mt-4">Subject Marks</h6>
+                                                            <div id="subjectMarksContainer">
+                                                                <!-- Subject marks inputs will be added by JavaScript -->
+                                                            </div>
+
+                                                            <div class="mt-3">
+                                                                <button type="button"
+                                                                    class="btn btn-sm btn-outline-primary"
+                                                                    onclick="addSubjectField()">
+                                                                    <i class="fas fa-plus me-1"></i> Add Subject
+                                                                </button>
+                                                            </div>
+
+                                                            <div class="mt-4">
+                                                                <button type="submit" class="btn btn-primary">Save
+                                                                    Result</button>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Existing Results</h5>
+                                                        <div class="table-responsive"
+                                                            style="max-height: 400px; overflow-y: auto;">
+                                                            <table class="table table-sm">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th>Roll No.</th>
+                                                                        <th>Name</th>
+                                                                        <th>Class</th>
+                                                                        <th>Percentage</th>
+                                                                        <th>Action</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody id="existingResultsTable">
+                                                                    <!-- Existing results will be populated by JavaScript -->
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Student Management -->
+                                    <div id="adminStudents" class="admin-tab" style="display: none;">
+                                        <h4>Student Management</h4>
+                                        <div class="row mb-4">
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Add New Student</h5>
+                                                        <form id="addStudentForm">
+                                                            <div class="row">
+                                                                <div class="col-md-6 mb-3">
+                                                                    <label for="newStudentName"
+                                                                        class="form-label">Student Name *</label>
+                                                                    <input type="text" class="form-control"
+                                                                        id="newStudentName" required>
+                                                                </div>
+                                                                <div class="col-md-6 mb-3">
+                                                                    <label for="newStudentClass"
+                                                                        class="form-label">Class *</label>
+                                                                    <select class="form-select" id="newStudentClass"
+                                                                        required>
+                                                                        <option value="">Select Class</option>
+                                                                        <option value="9">Class 9</option>
+                                                                        <option value="10">Class 10</option>
+                                                                        <option value="11">Class 11</option>
+                                                                        <option value="12">Class 12</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                            <div class="row">
+                                                                <div class="col-md-6 mb-3">
+                                                                    <label for="newStudentRoll" class="form-label">Roll
+                                                                        Number *</label>
+                                                                    <input type="text" class="form-control"
+                                                                        id="newStudentRoll" required>
+                                                                </div>
+                                                                <div class="col-md-6 mb-3">
+                                                                    <label for="newStudentFather"
+                                                                        class="form-label">Father's Name *</label>
+                                                                    <input type="text" class="form-control"
+                                                                        id="newStudentFather" required>
+                                                                </div>
+                                                            </div>
+                                                            <button type="submit" class="btn btn-primary">Add
+                                                                Student</button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Class-wise Student Count</h5>
+                                                        <div class="table-responsive">
+                                                            <table class="table table-bordered">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th>Class</th>
+                                                                        <th>Total Students</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody id="classWiseCount">
+                                                                    <!-- Class-wise counts will be populated by JavaScript -->
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="card">
+                                            <div class="card-body">
+                                                <h5 class="card-title">All Students</h5>
+                                                <div class="table-responsive">
+                                                    <table class="table data-table">
+                                                        <thead>
+                                                            <tr>
+                                                                <th>Roll No.</th>
+                                                                <th>Student Name</th>
+                                                                <th>Class</th>
+                                                                <th>Father's Name</th>
+                                                                <th>Actions</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody id="allStudentsTable">
+                                                            <!-- All students will be populated by JavaScript -->
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Study Resources -->
+                                    <div id="adminResources" class="admin-tab" style="display: none;">
+                                        <h4>Manage Study Resources</h4>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Upload Resource</h5>
+                                                        <form id="uploadResourceForm">
+                                                            <div class="mb-3">
+                                                                <label for="resourceTitle" class="form-label">Title
+                                                                    *</label>
+                                                                <input type="text" class="form-control"
+                                                                    id="resourceTitle" required>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="resourceClass" class="form-label">Class
+                                                                    *</label>
+                                                                <select class="form-select" id="resourceClass" required>
+                                                                    <option value="">Select Class</option>
+                                                                    <option value="9">Class 9</option>
+                                                                    <option value="10">Class 10</option>
+                                                                    <option value="11">Class 11</option>
+                                                                    <option value="12">Class 12</option>
+                                                                </select>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="resourceType" class="form-label">Resource
+                                                                    Type *</label>
+                                                                <select class="form-select" id="resourceType" required>
+                                                                    <option value="">Select Type</option>
+                                                                    <option value="assignment">Assignment</option>
+                                                                    <option value="notes">Notes</option>
+                                                                    <option value="video">Video Lecture</option>
+                                                                </select>
+                                                            </div>
+                                                            <button type="submit" class="btn btn-primary">Upload
+                                                                Resource</button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-8">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Existing Resources</h5>
+                                                        <div class="table-responsive"
+                                                            style="max-height: 400px; overflow-y: auto;">
+                                                            <table class="table table-sm">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th>Title</th>
+                                                                        <th>Class</th>
+                                                                        <th>Type</th>
+                                                                        <th>Date</th>
+                                                                        <th>Actions</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody id="existingResourcesTable">
+                                                                    <!-- Existing resources will be populated by JavaScript -->
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Notifications -->
+                                    <div id="adminNotifications" class="admin-tab" style="display: none;">
+                                        <h4>Manage Notifications</h4>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Add Notification</h5>
+                                                        <form id="addNotificationForm">
+                                                            <div class="mb-3">
+                                                                <label for="notificationTitle" class="form-label">Title
+                                                                    *</label>
+                                                                <input type="text" class="form-control"
+                                                                    id="notificationTitle" required>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="notificationContent"
+                                                                    class="form-label">Content *</label>
+                                                                <textarea class="form-control" id="notificationContent"
+                                                                    rows="4" required></textarea>
+                                                            </div>
+                                                            <button type="submit" class="btn btn-primary">Add
+                                                                Notification</button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="card">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Existing Notifications</h5>
+                                                        <div class="table-responsive"
+                                                            style="max-height: 400px; overflow-y: auto;">
+                                                            <table class="table table-sm">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th>Title</th>
+                                                                        <th>Date</th>
+                                                                        <th>Actions</th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody id="existingNotificationsTable">
+                                                                    <!-- Existing notifications will be populated by JavaScript -->
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Contact Messages -->
+                                    <div id="adminContact" class="admin-tab" style="display: none;">
+                                        <h4>Contact Messages</h4>
+                                        <div class="table-responsive">
+                                            <table class="table data-table">
+                                                <thead>
+                                                    <tr>
+                                                        <th>ID</th>
+                                                        <th>Name</th>
+                                                        <th>Email</th>
+                                                        <th>Subject</th>
+                                                        <th>Date</th>
+                                                        <th>Actions</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="contactMessagesTable">
+                                                    <!-- Contact messages will be populated by JavaScript -->
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>RLS Inter College</h5>
+                    <p>Providing quality education since 1995. We aim to develop holistic individuals who are
+                        academically excellent and socially responsible.</p>
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="#" onclick="showTab('home')">Home</a>
+                        <a href="#" onclick="showTab('about')">About Us</a>
+                        <a href="#" onclick="showTab('admission')">Admission</a>
+                        <a href="#" onclick="showTab('result')">Results</a>
+                        <a href="#" onclick="showTab('contact')">Contact Us</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Civil Lines, Lucknow</p>
+                    <p><i class="fas fa-phone me-2"></i> 011-2555-6789</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@rlscollege.edu.in</p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>School Hours</h5>
+                    <p>Monday - Friday: 8:00 AM - 3:00 PM</p>
+                    <p>Saturday: 8:00 AM - 12:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Ram Lakhan Shukla Smarak Inter College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // ===== GLOBAL VARIABLES =====
+        let currentTab = 'home';
+        let isAdminLoggedIn = false;
+        let deferredPrompt;
+
+        // ===== INITIALIZE PAGE =====
+        document.addEventListener('DOMContentLoaded', function () {
+            console.log('Website initialized');
+
+            // Initialize data storage
+            initDataStorage();
+
+            // Show home tab by default
+            showTab('home');
+
+            // Setup event listeners
+            setupEventListeners();
+
+            // Initialize PWA
+            initPWA();
+
+            // Generate event calendar
+            generateEventCalendar();
+
+            // Load resources
+            loadResources();
+
+            // Update admin dashboard counts
+            updateAdminDashboard();
+        });
+
+        // ===== DATA STORAGE =====
+        function initDataStorage() {
+            if (!localStorage.getItem('rlsCollegeData')) {
+                const initialData = {
+                    students: [
+                        { id: 1, name: "Anjali Sharma", class: "10", roll: "10125", section: "A", father: "Rajesh Sharma", mother: "Sunita Sharma", dob: "2008-05-15", mobile: "9876543210", address: "123, Civil Lines, Lucknow" },
+                        { id: 2, name: "Rohan Verma", class: "12", roll: "12001", section: "A", father: "Amit Verma", mother: "Priya Verma", dob: "2006-08-22", mobile: "9876543211", address: "456, Gandhi Nagar, Lucknow" }
+                    ],
+                    admissionRequests: [
+                        { id: 1, name: "Amit Kumar", father: "Raj Kumar", class: "6", mobile: "9876543213", email: "amit@example.com", address: "321, Model Town, Lucknow", date: "2024-11-01", status: "pending" }
+                    ],
+                    results: [
+                        {
+                            id: 1, studentId: 1, examType: "Annual", year: 2024, subjects: [
+                                { name: "English", maxMarks: 100, marks: 95, grade: "A+" },
+                                { name: "Hindi", maxMarks: 100, marks: 92, grade: "A+" },
+                                { name: "Mathematics", maxMarks: 100, marks: 98, grade: "A+" },
+                                { name: "Science", maxMarks: 100, marks: 96, grade: "A+" },
+                                { name: "Social Science", maxMarks: 100, marks: 94, grade: "A+" }
+                            ], total: 475, percentage: 95, division: "First", status: "PASS"
+                        }
+                    ],
+                    resources: [
+                        { id: 1, title: "Mathematics Assignment - Chapter 1", class: "10", type: "assignment", date: "2024-10-15" },
+                        { id: 2, title: "Chemical Reactions Notes", class: "10", type: "notes", date: "2024-10-10" },
+                        { id: 3, title: "Physics Numericals", class: "12", type: "assignment", date: "2024-10-12" }
+                    ],
+                    notifications: [
+                        { id: 1, title: "Winter Vacation Schedule", content: "Winter vacation will be observed from 25th December 2024 to 5th January 2025.", date: "2024-12-05" },
+                        { id: 2, title: "Annual Sports Day", content: "Annual Sports Day will be celebrated on 15th December 2024.", date: "2024-12-02" }
+                    ],
+                    contactMessages: [
+                        { id: 1, name: "Rahul Verma", email: "rahul@example.com", subject: "Admission Inquiry", message: "I would like to know about admission process.", date: "2024-11-05", status: "pending" }
+                    ],
+                    settings: {
+                        adminPassword: "admin123",
+                        schoolName: "RLS Inter College"
+                    }
+                };
+
+                localStorage.setItem('rlsCollegeData', JSON.stringify(initialData));
+                console.log('Initial data created');
+            } else {
+                console.log('Existing data loaded');
+            }
+        }
+
+        function getData() {
+            return JSON.parse(localStorage.getItem('rlsCollegeData'));
+        }
+
+        function saveData(data) {
+            localStorage.setItem('rlsCollegeData', JSON.stringify(data));
+            console.log('Data saved');
+        }
+
+        // ===== TAB MANAGEMENT =====
+        function showTab(tabName) {
+            console.log('Showing tab:', tabName);
+
+            // Hide all tabs
+            const tabs = document.querySelectorAll('.tab-pane');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+                tab.style.display = 'none';
+            });
+
+            // Remove active class from nav links
+            const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-item');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Show selected tab
+            const selectedTab = document.getElementById(tabName);
+            if (selectedTab) {
+                selectedTab.style.display = 'block';
+                setTimeout(() => {
+                    selectedTab.classList.add('active');
+                }, 10);
+            }
+
+            currentTab = tabName;
+
+            // Update mobile navigation
+            updateMobileNav(tabName);
+
+            // Special handling for admin panel
+            if (tabName === 'adminPanel' && !isAdminLoggedIn) {
+                showTab('adminLogin');
+                return;
+            }
+
+            // Update admin dashboard if needed
+            if (tabName === 'adminPanel') {
+                updateAdminDashboard();
+                showAdminTab('adminDashboard');
+            }
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        function updateMobileNav(tabName) {
+            const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+            mobileNavItems.forEach(item => {
+                item.classList.remove('active');
+            });
+
+            const tabToMobileMap = {
+                'home': 1,
+                'result': 2,
+                'admission': 3,
+                'assignments': 4
+            };
+
+            if (tabToMobileMap[tabName]) {
+                const item = document.querySelector(`.mobile-nav-item:nth-child(${tabToMobileMap[tabName]})`);
+                if (item) item.classList.add('active');
+            }
+        }
+
+        // ===== EVENT LISTENERS =====
+        function setupEventListeners() {
+            // Admission form
+            const admissionForm = document.getElementById('admissionForm');
+            if (admissionForm) {
+                admissionForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    submitAdmissionForm();
+                });
+            }
+
+            // Result form
+            const resultForm = document.getElementById('resultForm');
+            if (resultForm) {
+                resultForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    checkResult();
+                });
+            }
+
+            // Admin login form
+            const loginForm = document.getElementById('loginForm');
+            if (loginForm) {
+                loginForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    loginAdmin();
+                });
+            }
+
+            // Contact form
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    submitContactForm();
+                });
+            }
+
+            // Admin forms
+            const addResultForm = document.getElementById('addResultForm');
+            if (addResultForm) {
+                addResultForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    saveResult();
+                });
+            }
+
+            const addStudentForm = document.getElementById('addStudentForm');
+            if (addStudentForm) {
+                addStudentForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    addStudent();
+                });
+            }
+
+            const uploadResourceForm = document.getElementById('uploadResourceForm');
+            if (uploadResourceForm) {
+                uploadResourceForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    uploadResource();
+                });
+            }
+
+            const addNotificationForm = document.getElementById('addNotificationForm');
+            if (addNotificationForm) {
+                addNotificationForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    addNotification();
+                });
+            }
+
+            console.log('Event listeners set up');
+        }
+
+        // ===== ADMISSION FORM =====
+        function submitAdmissionForm() {
+            const data = getData();
+            const newId = data.admissionRequests.length > 0 ?
+                Math.max(...data.admissionRequests.map(req => req.id)) + 1 : 1;
+
+            const newAdmission = {
+                id: newId,
+                name: document.getElementById('studentName').value,
+                father: document.getElementById('fatherName').value,
+                class: document.getElementById('classApplying').value,
+                mobile: document.getElementById('mobile').value,
+                address: document.getElementById('address').value,
+                date: new Date().toISOString().split('T')[0],
+                status: 'pending'
+            };
+
+            data.admissionRequests.push(newAdmission);
+            saveData(data);
+
+            showToast('Admission Form Submitted', 'Your admission form has been submitted successfully.', 'success');
+
+            // Reset form
+            document.getElementById('admissionForm').reset();
+
+            // Update admin dashboard
+            updateAdminDashboard();
+        }
+
+        // ===== RESULT SYSTEM =====
+        function checkResult() {
+            const classVal = document.getElementById('resultClass').value;
+            const rollNo = document.getElementById('rollNumber').value;
+
+            const data = getData();
+            const student = data.students.find(s => s.class === classVal && s.roll === rollNo);
+
+            if (!student) {
+                showToast('Result Not Found', 'No result found for the provided class and roll number.', 'error');
+                document.getElementById('resultDisplay').style.display = 'none';
+                return;
+            }
+
+            const result = data.results.find(r => r.studentId === student.id);
+
+            if (!result) {
+                showToast('Result Not Found', 'Result not yet published for this student.', 'error');
+                document.getElementById('resultDisplay').style.display = 'none';
+                return;
+            }
+
+            // Populate result display
+            document.getElementById('resultStudentName').textContent = student.name;
+            document.getElementById('resultFatherName').textContent = student.father;
+            document.getElementById('resultStudentClass').textContent = student.class;
+            document.getElementById('resultStudentRoll').textContent = student.roll;
+
+            // Populate result table
+            const resultTableBody = document.getElementById('resultTableBody');
+            resultTableBody.innerHTML = '';
+
+            let totalMax = 0;
+            let totalObtained = 0;
+
+            result.subjects.forEach(subject => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${subject.name}</td>
+                    <td>${subject.maxMarks}</td>
+                    <td>${subject.marks}</td>
+                    <td>${subject.grade}</td>
+                `;
+                resultTableBody.appendChild(row);
+
+                totalMax += subject.maxMarks;
+                totalObtained += subject.marks;
+            });
+
+            document.getElementById('totalMarks').textContent = totalObtained;
+            document.getElementById('resultPercentage').textContent = result.percentage + '%';
+            document.getElementById('resultStatus').textContent = result.status;
+            document.getElementById('resultDivision').textContent = result.division;
+
+            // Determine overall grade
+            const percentage = result.percentage;
+            let overallGrade = 'F';
+
+            if (percentage >= 90) overallGrade = 'A+';
+            else if (percentage >= 80) overallGrade = 'A';
+            else if (percentage >= 70) overallGrade = 'B+';
+            else if (percentage >= 60) overallGrade = 'B';
+            else if (percentage >= 50) overallGrade = 'C';
+            else if (percentage >= 40) overallGrade = 'D';
+            else if (percentage >= 33) overallGrade = 'E';
+
+            document.getElementById('totalGrade').textContent = overallGrade;
+
+            // Show result display
+            document.getElementById('resultDisplay').style.display = 'block';
+
+            // Scroll to result
+            document.getElementById('resultDisplay').scrollIntoView({ behavior: 'smooth' });
+
+            showToast('Result Found', `Result for ${student.name} loaded successfully.`, 'success');
+        }
+
+        function downloadResult() {
+            const resultCard = document.getElementById('resultCard');
+
+            html2canvas(resultCard).then(canvas => {
+                const link = document.createElement('a');
+                link.download = `Result_${document.getElementById('resultStudentName').textContent}.png`;
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+
+                showToast('Result Downloaded', 'Result has been downloaded as PNG image.', 'success');
+            });
+        }
+
+        function printResult() {
+            const printContent = document.getElementById('resultCard').innerHTML;
+            const originalContent = document.body.innerHTML;
+
+            document.body.innerHTML = printContent;
+            window.print();
+            document.body.innerHTML = originalContent;
+
+            // Restore the tab view
+            showTab('result');
+            document.getElementById('resultDisplay').style.display = 'block';
+
+            showToast('Print Started', 'Result printing started.', 'success');
+        }
+
+        // ===== CONTACT FORM =====
+        function submitContactForm() {
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const subject = document.getElementById('contactSubject').value;
+            const message = document.getElementById('contactMessage').value;
+
+            const data = getData();
+            const newId = data.contactMessages.length > 0 ?
+                Math.max(...data.contactMessages.map(msg => msg.id)) + 1 : 1;
+
+            const newMessage = {
+                id: newId,
+                name: name,
+                email: email,
+                subject: subject,
+                message: message,
+                date: new Date().toISOString().split('T')[0],
+                status: 'pending'
+            };
+
+            data.contactMessages.push(newMessage);
+            saveData(data);
+
+            showToast('Message Sent', 'Your message has been sent successfully.', 'success');
+
+            // Reset form
+            document.getElementById('contactForm').reset();
+
+            // Update admin dashboard
+            updateAdminDashboard();
+        }
+
+        // ===== ADMIN SYSTEM =====
+        function loginAdmin() {
+            const username = document.getElementById('adminUsername').value;
+            const password = document.getElementById('adminPassword').value;
+
+            const data = getData();
+
+            if (username === 'admin' && password === data.settings.adminPassword) {
+                isAdminLoggedIn = true;
+                showTab('adminPanel');
+                showToast('Login Successful', 'Welcome to Admin Panel.', 'success');
+            } else {
+                showToast('Login Failed', 'Invalid username or password.', 'error');
+            }
+        }
+
+        function logoutAdmin() {
+            isAdminLoggedIn = false;
+            showTab('home');
+            showToast('Logged Out', 'You have been logged out successfully.', 'success');
+        }
+
+        function showAdminTab(tabId) {
+            // Hide all admin tabs
+            const adminTabs = document.querySelectorAll('.admin-tab');
+            adminTabs.forEach(tab => {
+                tab.style.display = 'none';
+                tab.classList.remove('active');
+            });
+
+            // Remove active class from admin sidebar links
+            const adminLinks = document.querySelectorAll('#adminTabs .nav-link');
+            adminLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Show selected tab
+            const selectedTab = document.getElementById(tabId);
+            if (selectedTab) {
+                selectedTab.style.display = 'block';
+                selectedTab.classList.add('active');
+            }
+
+            // Mark active link
+            const activeLink = document.querySelector(`#adminTabs a[href="#"][onclick*="${tabId}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+
+            // Load data for the tab
+            if (tabId === 'adminAdmission') {
+                loadAdmissionRequests();
+            } else if (tabId === 'adminResult') {
+                loadResultManagement();
+            } else if (tabId === 'adminStudents') {
+                loadStudentManagement();
+            } else if (tabId === 'adminResources') {
+                loadResourceManagement();
+            } else if (tabId === 'adminNotifications') {
+                loadNotificationManagement();
+            } else if (tabId === 'adminContact') {
+                loadContactMessages();
+            }
+        }
+
+        function updateAdminDashboard() {
+            const data = getData();
+
+            // Update counts
+            document.getElementById('admissionCount').textContent = data.admissionRequests.length;
+            document.getElementById('studentCount').textContent = data.students.length;
+            document.getElementById('resultCount').textContent = data.results.length;
+            document.getElementById('contactCount').textContent = data.contactMessages.length;
+        }
+
+        // ===== ADMISSION REQUESTS =====
+        function loadAdmissionRequests() {
+            const data = getData();
+            const table = document.getElementById('admissionTable');
+            if (!table) return;
+
+            table.innerHTML = '';
+
+            if (data.admissionRequests.length === 0) {
+                table.innerHTML = '<tr><td colspan="7" class="text-center">No admission requests found.</td></tr>';
+                return;
+            }
+
+            data.admissionRequests.forEach(request => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${request.id}</td>
+                    <td>${request.name}</td>
+                    <td>${request.father}</td>
+                    <td>${request.class}</td>
+                    <td>${request.mobile}</td>
+                    <td>${request.date}</td>
+                    <td>
+                        <button class="btn btn-sm btn-success" onclick="confirmAdmission(${request.id})">
+                            <i class="fas fa-check"></i> Confirm
+                        </button>
+                        <button class="btn btn-sm btn-danger" onclick="deleteAdmission(${request.id})">
+                            <i class="fas fa-times"></i> Reject
+                        </button>
+                    </td>
+                `;
+                table.appendChild(row);
+            });
+        }
+
+        function confirmAdmission(id) {
+            const data = getData();
+            const requestIndex = data.admissionRequests.findIndex(req => req.id === id);
+
+            if (requestIndex === -1) return;
+
+            const request = data.admissionRequests[requestIndex];
+
+            // Generate student ID
+            const newStudentId = data.students.length > 0 ?
+                Math.max(...data.students.map(s => s.id)) + 1 : 1;
+
+            // Generate roll number
+            const classStudents = data.students.filter(s => s.class === request.class);
+            const newRoll = `${request.class}${(classStudents.length + 1).toString().padStart(3, '0')}`;
+
+            // Create new student
+            const newStudent = {
+                id: newStudentId,
+                name: request.name,
+                class: request.class,
+                roll: newRoll,
+                section: 'A',
+                father: request.father,
+                mobile: request.mobile,
+                address: request.address
+            };
+
+            data.students.push(newStudent);
+            data.admissionRequests.splice(requestIndex, 1);
+
+            saveData(data);
+
+            // Reload admission requests
+            loadAdmissionRequests();
+            updateAdminDashboard();
+
+            showToast('Admission Confirmed', `Student ${request.name} added with Roll No: ${newRoll}`, 'success');
+        }
+
+        function deleteAdmission(id) {
+            const data = getData();
+            const requestIndex = data.admissionRequests.findIndex(req => req.id === id);
+
+            if (requestIndex === -1) return;
+
+            const request = data.admissionRequests[requestIndex];
+            data.admissionRequests.splice(requestIndex, 1);
+            saveData(data);
+
+            // Reload admission requests
+            loadAdmissionRequests();
+            updateAdminDashboard();
+
+            showToast('Admission Rejected', `Admission request for ${request.name} rejected.`, 'success');
+        }
+
+        // ===== RESULT MANAGEMENT =====
+        function loadResultManagement() {
+            const data = getData();
+
+            // Populate student select
+            const studentSelect = document.getElementById('resultStudentSelect');
+            if (studentSelect) {
+                studentSelect.innerHTML = '<option value="">Select Student</option>';
+
+                data.students.forEach(student => {
+                    const option = document.createElement('option');
+                    option.value = student.id;
+                    option.textContent = `${student.name} (Class ${student.class}, Roll: ${student.roll})`;
+                    studentSelect.appendChild(option);
+                });
+            }
+
+            // Load existing results
+            const resultsTable = document.getElementById('existingResultsTable');
+            if (resultsTable) {
+                resultsTable.innerHTML = '';
+
+                if (data.results.length === 0) {
+                    resultsTable.innerHTML = '<tr><td colspan="5" class="text-center">No results found.</td></tr>';
+                    return;
+                }
+
+                data.results.forEach(result => {
+                    const student = data.students.find(s => s.id === result.studentId);
+                    if (!student) return;
+
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${student.roll}</td>
+                        <td>${student.name}</td>
+                        <td>${student.class}</td>
+                        <td>${result.percentage}%</td>
+                        <td>
+                            <button class="btn btn-sm btn-danger" onclick="deleteResult(${result.id})">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </td>
+                    `;
+                    resultsTable.appendChild(row);
+                });
+            }
+
+            // Initialize subject fields
+            initSubjectFields();
+        }
+
+        function initSubjectFields() {
+            const container = document.getElementById('subjectMarksContainer');
+            if (!container) return;
+
+            container.innerHTML = '';
+
+            // Add 5 default subject fields
+            for (let i = 0; i < 5; i++) {
+                addSubjectField();
+            }
+        }
+
+        function addSubjectField() {
+            const container = document.getElementById('subjectMarksContainer');
+            if (!container) return;
+
+            const fieldId = `subject_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+
+            const fieldDiv = document.createElement('div');
+            fieldDiv.className = 'row mb-2';
+            fieldDiv.innerHTML = `
+                <div class="col-md-5">
+                    <input type="text" class="form-control form-control-sm" placeholder="Subject Name" id="${fieldId}_name">
+                </div>
+                <div class="col-md-3">
+                    <input type="number" class="form-control form-control-sm" placeholder="Max" value="100" id="${fieldId}_max">
+                </div>
+                <div class="col-md-3">
+                    <input type="number" class="form-control form-control-sm" placeholder="Marks" id="${fieldId}_marks">
+                </div>
+                <div class="col-md-1">
+                    <button type="button" class="btn btn-sm btn-danger" onclick="this.parentElement.parentElement.remove()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            `;
+            container.appendChild(fieldDiv);
+        }
+
+        function saveResult() {
+            const studentId = parseInt(document.getElementById('resultStudentSelect').value);
+            const examType = document.getElementById('examType').value;
+
+            if (!studentId) {
+                showToast('Error', 'Please select a student.', 'error');
+                return;
+            }
+
+            // Collect subject data
+            const subjectFields = document.querySelectorAll('#subjectMarksContainer > .row');
+            const subjects = [];
+            let totalMarks = 0;
+            let totalMax = 0;
+
+            for (let field of subjectFields) {
+                const name = field.querySelector('input[placeholder="Subject Name"]').value;
+                const max = parseInt(field.querySelector('input[placeholder="Max"]').value) || 100;
+                const marks = parseInt(field.querySelector('input[placeholder="Marks"]').value) || 0;
+
+                if (name) {
+                    subjects.push({ name, maxMarks: max, marks });
+                    totalMarks += marks;
+                    totalMax += max;
+                }
+            }
+
+            if (subjects.length === 0) {
+                showToast('Error', 'Please add at least one subject.', 'error');
+                return;
+            }
+
+            const percentage = totalMax > 0 ? ((totalMarks / totalMax) * 100).toFixed(2) : 0;
+
+            // Determine division and status
+            let division = 'Fail';
+            let status = 'FAIL';
+
+            if (percentage >= 60) {
+                division = 'First';
+                status = 'PASS';
+            } else if (percentage >= 45) {
+                division = 'Second';
+                status = 'PASS';
+            } else if (percentage >= 33) {
+                division = 'Third';
+                status = 'PASS';
+            }
+
+            const data = getData();
+            const student = data.students.find(s => s.id === studentId);
+
+            const newResult = {
+                id: data.results.length > 0 ? Math.max(...data.results.map(r => r.id)) + 1 : 1,
+                studentId,
+                examType,
+                year: new Date().getFullYear(),
+                subjects,
+                total: totalMarks,
+                percentage: parseFloat(percentage),
+                division,
+                status
+            };
+
+            data.results.push(newResult);
+            saveData(data);
+
+            // Reload results
+            loadResultManagement();
+            updateAdminDashboard();
+
+            showToast('Result Saved', `Result for ${student.name} has been saved.`, 'success');
+
+            // Clear form
+            document.getElementById('resultStudentSelect').value = '';
+            initSubjectFields();
+        }
+
+        function deleteResult(resultId) {
+            if (!confirm('Are you sure you want to delete this result?')) return;
+
+            const data = getData();
+            const resultIndex = data.results.findIndex(r => r.id === resultId);
+
+            if (resultIndex === -1) return;
+
+            data.results.splice(resultIndex, 1);
+            saveData(data);
+
+            // Reload results
+            loadResultManagement();
+            updateAdminDashboard();
+
+            showToast('Result Deleted', 'Result has been deleted.', 'success');
+        }
+
+        // ===== STUDENT MANAGEMENT =====
+        function loadStudentManagement() {
+            const data = getData();
+
+            // Update class-wise count
+            const classWiseCount = document.getElementById('classWiseCount');
+            if (classWiseCount) {
+                classWiseCount.innerHTML = '';
+
+                const classes = ['9', '10', '11', '12'];
+                classes.forEach(classVal => {
+                    const classStudents = data.students.filter(s => s.class === classVal);
+
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>Class ${classVal}</td>
+                        <td>${classStudents.length}</td>
+                    `;
+                    classWiseCount.appendChild(row);
+                });
+            }
+
+            // Load all students table
+            const allStudentsTable = document.getElementById('allStudentsTable');
+            if (allStudentsTable) {
+                allStudentsTable.innerHTML = '';
+
+                if (data.students.length === 0) {
+                    allStudentsTable.innerHTML = '<tr><td colspan="5" class="text-center">No students found.</td></tr>';
+                    return;
+                }
+
+                data.students.forEach(student => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${student.roll}</td>
+                        <td>${student.name}</td>
+                        <td>${student.class}</td>
+                        <td>${student.father}</td>
+                        <td>
+                            <button class="btn btn-sm btn-danger" onclick="deleteStudent(${student.id})">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </td>
+                    `;
+                    allStudentsTable.appendChild(row);
+                });
+            }
+        }
+
+        function addStudent() {
+            const data = getData();
+
+            const newStudent = {
+                id: data.students.length > 0 ? Math.max(...data.students.map(s => s.id)) + 1 : 1,
+                name: document.getElementById('newStudentName').value,
+                class: document.getElementById('newStudentClass').value,
+                roll: document.getElementById('newStudentRoll').value,
+                section: 'A',
+                father: document.getElementById('newStudentFather').value
+            };
+
+            // Check if roll number already exists
+            const existingStudent = data.students.find(s =>
+                s.class === newStudent.class && s.roll === newStudent.roll);
+
+            if (existingStudent) {
+                showToast('Error', `Roll number ${newStudent.roll} already exists in Class ${newStudent.class}.`, 'error');
+                return;
+            }
+
+            data.students.push(newStudent);
+            saveData(data);
+
+            // Reset form
+            document.getElementById('addStudentForm').reset();
+
+            // Reload student management
+            loadStudentManagement();
+            updateAdminDashboard();
+
+            showToast('Student Added', `${newStudent.name} has been added to Class ${newStudent.class}.`, 'success');
+        }
+
+        function deleteStudent(studentId) {
+            if (!confirm('Are you sure you want to delete this student?')) return;
+
+            const data = getData();
+            const studentIndex = data.students.findIndex(s => s.id === studentId);
+
+            if (studentIndex === -1) return;
+
+            const student = data.students[studentIndex];
+
+            // Delete student
+            data.students.splice(studentIndex, 1);
+
+            // Delete student's results
+            data.results = data.results.filter(r => r.studentId !== studentId);
+
+            saveData(data);
+
+            // Reload student management
+            loadStudentManagement();
+            updateAdminDashboard();
+
+            showToast('Student Deleted', `${student.name} has been deleted.`, 'success');
+        }
+
+        // ===== RESOURCE MANAGEMENT =====
+        function loadResourceManagement() {
+            const data = getData();
+            const table = document.getElementById('existingResourcesTable');
+            if (!table) return;
+
+            table.innerHTML = '';
+
+            if (data.resources.length === 0) {
+                table.innerHTML = '<tr><td colspan="5" class="text-center">No resources found.</td></tr>';
+                return;
+            }
+
+            data.resources.forEach(resource => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${resource.title}</td>
+                    <td>Class ${resource.class}</td>
+                    <td><span class="badge bg-info">${resource.type}</span></td>
+                    <td>${resource.date}</td>
+                    <td>
+                        <button class="btn btn-sm btn-danger" onclick="deleteResource(${resource.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                `;
+                table.appendChild(row);
+            });
+        }
+
+        function uploadResource() {
+            const data = getData();
+
+            const newResource = {
+                id: data.resources.length > 0 ? Math.max(...data.resources.map(r => r.id)) + 1 : 1,
+                title: document.getElementById('resourceTitle').value,
+                class: document.getElementById('resourceClass').value,
+                type: document.getElementById('resourceType').value,
+                date: new Date().toISOString().split('T')[0]
+            };
+
+            data.resources.push(newResource);
+            saveData(data);
+
+            // Reset form
+            document.getElementById('uploadResourceForm').reset();
+
+            // Reload resources
+            loadResourceManagement();
+            updateAdminDashboard();
+
+            // Update resources on assignments tab
+            loadResources();
+
+            showToast('Resource Uploaded', `${newResource.title} has been uploaded.`, 'success');
+        }
+
+        function deleteResource(resourceId) {
+            if (!confirm('Are you sure you want to delete this resource?')) return;
+
+            const data = getData();
+            const resourceIndex = data.resources.findIndex(r => r.id === resourceId);
+
+            if (resourceIndex === -1) return;
+
+            const resource = data.resources[resourceIndex];
+
+            data.resources.splice(resourceIndex, 1);
+            saveData(data);
+
+            // Reload resources
+            loadResourceManagement();
+            updateAdminDashboard();
+
+            // Update resources on assignments tab
+            loadResources();
+
+            showToast('Resource Deleted', `${resource.title} has been deleted.`, 'success');
+        }
+
+        // ===== NOTIFICATION MANAGEMENT =====
+        function loadNotificationManagement() {
+            const data = getData();
+            const table = document.getElementById('existingNotificationsTable');
+            if (!table) return;
+
+            table.innerHTML = '';
+
+            if (data.notifications.length === 0) {
+                table.innerHTML = '<tr><td colspan="3" class="text-center">No notifications found.</td></tr>';
+                return;
+            }
+
+            data.notifications.forEach(notification => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${notification.title}</td>
+                    <td>${notification.date}</td>
+                    <td>
+                        <button class="btn btn-sm btn-danger" onclick="deleteNotification(${notification.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                `;
+                table.appendChild(row);
+            });
+        }
+
+        function addNotification() {
+            const data = getData();
+
+            const newNotification = {
+                id: data.notifications.length > 0 ? Math.max(...data.notifications.map(n => n.id)) + 1 : 1,
+                title: document.getElementById('notificationTitle').value,
+                content: document.getElementById('notificationContent').value,
+                date: new Date().toISOString().split('T')[0]
+            };
+
+            data.notifications.push(newNotification);
+            saveData(data);
+
+            // Reset form
+            document.getElementById('addNotificationForm').reset();
+
+            // Reload notifications
+            loadNotificationManagement();
+            updateAdminDashboard();
+
+            showToast('Notification Added', `${newNotification.title} has been added.`, 'success');
+        }
+
+        function deleteNotification(notificationId) {
+            if (!confirm('Are you sure you want to delete this notification?')) return;
+
+            const data = getData();
+            const notificationIndex = data.notifications.findIndex(n => n.id === notificationId);
+
+            if (notificationIndex === -1) return;
+
+            const notification = data.notifications[notificationIndex];
+
+            data.notifications.splice(notificationIndex, 1);
+            saveData(data);
+
+            // Reload notifications
+            loadNotificationManagement();
+            updateAdminDashboard();
+
+            showToast('Notification Deleted', `${notification.title} has been deleted.`, 'success');
+        }
+
+        // ===== CONTACT MESSAGES =====
+        function loadContactMessages() {
+            const data = getData();
+            const table = document.getElementById('contactMessagesTable');
+            if (!table) return;
+
+            table.innerHTML = '';
+
+            if (data.contactMessages.length === 0) {
+                table.innerHTML = '<tr><td colspan="6" class="text-center">No messages found.</td></tr>';
+                return;
+            }
+
+            data.contactMessages.forEach(message => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${message.id}</td>
+                    <td>${message.name}</td>
+                    <td>${message.email}</td>
+                    <td>${message.subject}</td>
+                    <td>${message.date}</td>
+                    <td>
+                        <button class="btn btn-sm btn-danger" onclick="deleteContactMessage(${message.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                `;
+                table.appendChild(row);
+            });
+        }
+
+        function deleteContactMessage(messageId) {
+            if (!confirm('Are you sure you want to delete this message?')) return;
+
+            const data = getData();
+            const messageIndex = data.contactMessages.findIndex(m => m.id === messageId);
+
+            if (messageIndex === -1) return;
+
+            const message = data.contactMessages[messageIndex];
+            data.contactMessages.splice(messageIndex, 1);
+            saveData(data);
+
+            // Reload contact messages
+            loadContactMessages();
+            updateAdminDashboard();
+
+            showToast('Message Deleted', 'Message has been deleted.', 'success');
+        }
+
+        // ===== ASSIGNMENTS =====
+        function loadResources() {
+            const data = getData();
+            const container = document.getElementById('resourcesContainer');
+            if (!container) return;
+
+            container.innerHTML = '';
+
+            if (data.resources.length === 0) {
+                container.innerHTML = '<div class="col-12 text-center"><p>No resources available.</p></div>';
+                return;
+            }
+
+            data.resources.forEach(resource => {
+                const resourceCard = document.createElement('div');
+                resourceCard.className = 'col-md-4 mb-4 resource-card';
+                resourceCard.setAttribute('data-class', resource.class);
+                resourceCard.setAttribute('data-type', resource.type);
+
+                let icon = 'fa-file';
+                let btnClass = 'primary';
+
+                switch (resource.type) {
+                    case 'assignment': icon = 'fa-tasks'; btnClass = 'primary'; break;
+                    case 'notes': icon = 'fa-book'; btnClass = 'success'; break;
+                    case 'video': icon = 'fa-video'; btnClass = 'danger'; break;
+                }
+
+                resourceCard.innerHTML = `
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas ${icon} me-2 text-${btnClass}"></i>
+                                ${resource.title}
+                            </h5>
+                            <div class="mb-2">
+                                <span class="badge bg-secondary">Class ${resource.class}</span>
+                                <span class="badge bg-${btnClass}">${resource.type}</span>
+                            </div>
+                            <p class="card-text"><small class="text-muted">Posted: ${resource.date}</small></p>
+                        </div>
+                    </div>
+                `;
+
+                container.appendChild(resourceCard);
+            });
+        }
+
+        function filterResources(className) {
+            const resourceCards = document.querySelectorAll('.resource-card');
+
+            resourceCards.forEach(card => {
+                if (className === 'all' || card.getAttribute('data-class') === className) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Update active class in filter
+            const filterLinks = document.querySelectorAll('.list-group-item');
+            filterLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            event.target.classList.add('active');
+        }
+
+        // ===== EVENT CALENDAR =====
+        function generateEventCalendar() {
+            const calendarDiv = document.getElementById('eventCalendar');
+            if (!calendarDiv) return;
+
+            const today = new Date();
+            const currentMonth = today.getMonth();
+            const currentYear = today.getFullYear();
+
+            const monthNames = ["January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December"];
+
+            const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+            const firstDay = new Date(currentYear, currentMonth, 1).getDay();
+
+            let calendarHTML = `
+                <h6>${monthNames[currentMonth]} ${currentYear}</h6>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm">
+                        <thead>
+                            <tr>
+                                <th>Sun</th>
+                                <th>Mon</th>
+                                <th>Tue</th>
+                                <th>Wed</th>
+                                <th>Thu</th>
+                                <th>Fri</th>
+                                <th>Sat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+            `;
+
+            // Fill empty cells before first day
+            for (let i = 0; i < firstDay; i++) {
+                calendarHTML += '<td></td>';
+            }
+
+            // Fill days
+            let dayCounter = firstDay;
+            for (let day = 1; day <= daysInMonth; day++) {
+                if (dayCounter > 6) {
+                    calendarHTML += '</tr><tr>';
+                    dayCounter = 0;
+                }
+
+                const isToday = (day === today.getDate() && currentMonth === today.getMonth());
+                const hasEvent = (day === 10 || day === 15 || day === 20);
+
+                calendarHTML += `
+                    <td class="text-center ${isToday ? 'bg-primary text-white' : ''}">
+                        ${day}
+                        ${hasEvent ? '<br><small class="text-danger">●</small>' : ''}
+                    </td>
+                `;
+
+                dayCounter++;
+            }
+
+            // Fill remaining empty cells
+            while (dayCounter < 7 && dayCounter > 0) {
+                calendarHTML += '<td></td>';
+                dayCounter++;
+            }
+
+            calendarHTML += `
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-2">
+                    <small class="text-danger">●</small> <small>Event Day</small>
+                </div>
+            `;
+
+            calendarDiv.innerHTML = calendarHTML;
+        }
+
+        // ===== UTILITY FUNCTIONS =====
+        function registerEvent(eventName) {
+            showToast('Event Registration', `You have registered for ${eventName}.`, 'success');
+        }
+
+        function showToast(title, message, type) {
+            const toast = document.getElementById('notificationToast');
+            const toastTitle = document.getElementById('toastTitle');
+            const toastBody = document.getElementById('toastBody');
+
+            // Set title and message
+            toastTitle.textContent = title;
+            toastBody.textContent = message;
+
+            // Show toast
+            const bsToast = new bootstrap.Toast(toast);
+            bsToast.show();
+        }
+
+        // ===== PWA FUNCTIONALITY =====
+        function initPWA() {
+            // Create manifest dynamically
+            const manifest = {
+                "name": "RLS Inter College",
+                "short_name": "RLS College",
+                "description": "Ram Lakhan Shukla Smarak Inter College",
+                "start_url": ".",
+                "display": "standalone",
+                "background_color": "#2c3e50",
+                "theme_color": "#2c3e50",
+                "icons": [
+                    {
+                        "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏫</text></svg>",
+                        "sizes": "any",
+                        "type": "image/svg+xml"
+                    }
+                ]
+            };
+
+            const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+            const manifestURL = URL.createObjectURL(manifestBlob);
+            document.getElementById('manifest').href = manifestURL;
+
+            // Listen for beforeinstallprompt event
+            window.addEventListener('beforeinstallprompt', (e) => {
+                e.preventDefault();
+                deferredPrompt = e;
+                const installButton = document.getElementById('installButton');
+                installButton.style.display = 'flex';
+
+                installButton.addEventListener('click', () => {
+                    deferredPrompt.prompt();
+
+                    deferredPrompt.userChoice.then((choiceResult) => {
+                        if (choiceResult.outcome === 'accepted') {
+                            console.log('User installed the app');
+                        }
+                        deferredPrompt = null;
+                        installButton.style.display = 'none';
+                    });
+                });
+            });
+
+            window.addEventListener('appinstalled', () => {
+                console.log('App was installed');
+                const installButton = document.getElementById('installButton');
+                installButton.style.display = 'none';
+            });
+        }
+
+        // ===== DEBUGGING =====
+        console.log('School website script loaded successfully');
+    </script>
+</body>
+
+</html>
